@@ -359,12 +359,13 @@ source-model retraining.
 If you find this repository helpful, please consider citing our paper:
 
 ```bibtex
-@inproceedings{hou2026emc,
-  title     = {Efficient Memory Crystallization for Graph Learning under Non-Stationary Distribution Shifts},
-  author    = {Yue Hou and Ruomei Liu and Yingke Su and Junran Wu and Ke Xu},
-  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
-  year      = {2026},
-  note      = {arXiv:2610.02795}
+@inproceedings{
+hou2026efficient,
+title={Efficient Memory Crystallization for Graph Learning under Non-Stationary Distribution Shifts},
+author={Yue Hou and Ruomei Liu and Yingke Su and Wu Junran and Ke Xu},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+year={2026},
+url={https://openreview.net/forum?id=nG6LsRFiOk}
 }
 ```
 
